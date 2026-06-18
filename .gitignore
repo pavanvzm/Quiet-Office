@@ -1,0 +1,43 @@
+# Dependencies
+*/node_modules/
+node_modules/
+
+# Build outputs
+frontend/.next/
+frontend/out/
+frontend/build/
+android/YouTubeSummarizer/android/build/
+android/YouTubeSummarizer/android/app/build/
+android/YouTubeSummarizer/android/.gradle/
+
+# Python cache
+backend/__pycache__/
+backend/*.pyc
+backend/.venv/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Expo
+.expo/
