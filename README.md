@@ -9,6 +9,7 @@ AI-powered YouTube video summarization with multilingual support (English and Te
 - 🌐 **Multilingual Support** - Outputs in English or natural Telugu
 - 📋 **Copy to Clipboard** - One-click summary export
 - 🎨 **Modern Dark UI** - Sleek, responsive interface with animations
+- 📱 **Cross-Platform** - Web, Android (Expo), and iOS support
 
 ## Project Structure
 
@@ -27,6 +28,15 @@ Quiet-Office/
 │   │   └── lib/          # Utilities & API client
 │   ├── package.json
 │   └── .env.example
+│
+├── android/                # Android mobile app (Expo/React Native)
+│   └── YouTubeSummarizer/
+│       ├── src/
+│       │   ├── screens/   # App screens
+│       │   ├── components/ # UI components
+│       │   ├── services/   # API client
+│       │   └── types/     # TypeScript types
+│       └── README.md
 │
 └── README.md
 ```
@@ -59,7 +69,7 @@ cp .env.example .env
 uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-### Frontend Setup
+### Frontend Setup (Web)
 
 ```bash
 cd frontend
@@ -75,11 +85,30 @@ cp .env.example .env.local
 npm run dev
 ```
 
+### Android App Setup
+
+```bash
+cd android/YouTubeSummarizer
+
+# Install dependencies
+npm install
+
+# Generate native Android project
+npx expo prebuild --platform android
+
+# Run on emulator/device
+npx expo run:android
+
+# Or build APK
+cd android && ./gradlew assembleDebug
+```
+
 ### Access the Application
 
-- **Frontend**: http://localhost:3000
+- **Frontend (Web)**: http://localhost:3000
 - **Backend API**: http://localhost:8000
 - **API Docs**: http://localhost:8000/docs
+- **Android App**: Build from Expo project
 
 ## API Reference
 
@@ -161,6 +190,12 @@ This modular design allows each tool to be tested independently.
 - **Tailwind CSS** - Utility-first CSS framework
 - **Framer Motion** - Animations and transitions
 - **TypeScript** - Type safety
+
+### Mobile App
+- **Expo SDK** - React Native framework
+- **React Native** - Mobile UI framework
+- **Axios** - HTTP client for API calls
+- **Expo Clipboard** - Clipboard functionality
 
 ## License
 
