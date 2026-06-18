@@ -1,0 +1,24 @@
+# YouTube Video Summarizer Backend Dependencies
+
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# LangChain & OpenAI
+langchain==0.3.7
+langchain-openai==0.2.6
+langchain-core==0.3.21
+
+# YouTube Transcript Fetching
+youtube-transcript-api==0.6.3
+
+# Data Validation & Parsing
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# HTTP Client
+httpx==0.27.2
+
+# Environment Variables
+python-dotenv==1.0.1

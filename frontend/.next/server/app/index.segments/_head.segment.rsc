@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/1d4h-sglyo8ft.js","/_next/static/chunks/14mumt5_n0xhi.js"],"ViewportBoundary"]
+3:I[97367,["/_next/static/chunks/1d4h-sglyo8ft.js","/_next/static/chunks/14mumt5_n0xhi.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"YouTube Video Summarizer | AI-Powered Content Analysis"}],["$","meta","1",{"name":"description","content":"Transform YouTube videos into structured summaries with AI. Supports English and Telugu languages."}],["$","meta","2",{"name":"keywords","content":"youtube,summarizer,AI,transcript,summary,Telugu"}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"G42vSH-f4a0qxHIB0f1FU"}
